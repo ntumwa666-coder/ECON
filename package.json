@@ -1,0 +1,19 @@
+{
+  "name": "uganda-economics-news-search",
+  "version": "1.0.0",
+  "description": "Economics news search tool for Uganda's economic security",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Tests not implemented\" && exit 0"
+  },
+  "keywords": ["economics", "news", "uganda", "search", "rss"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "rss-parser": "^3.13.0",
+    "axios": "^1.6.5",
+    "commander": "^12.0.0"
+  }
+}
